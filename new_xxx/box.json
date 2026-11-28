@@ -1,7 +1,7 @@
 {
   "title": "小米路由器 - 软件中心",
   "content": "0",
-  "rom_version": "9.7.2",
+  "rom_version": "9.7.3",
   "rom_version_info": "新版本：$version<br>更新内容<br>全新界面<br>增加扩展功能<br>更新所有插件<br>修复BUG...",
   "down_xxx_url": "https://api.github.com/repos/V2023H/xxx_box/contents/new_xxx/xxx_install?ref=main",
   "box": [
@@ -15,7 +15,7 @@
       "size": "7104",
       "dep": "",
       "content": "轻量级的广告拦截程序。",
-      "sha": "3d457286ccbcea0e1eb981b724c7f25ce19a9a89",
+      "sha": "c5a1053d745fa18f6428867b7a2d19234d4841d4",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/adguard.tar?ref=main"
     },
     {
@@ -29,7 +29,7 @@
       "size": "31444",
       "dep": "",
       "content": "支持多种存储的文件列表程序。",
-      "sha": "64b27425f1dfb8cd289b9935070f31141c01a684",
+      "sha": "e77a38ecde4867effeb50b237166f7ce9e3dccb8",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/alist.tar?ref=main"
     },
     {
@@ -42,7 +42,7 @@
       "size": "1124",
       "dep": "",
       "content": "轻量级多协议下载工具。",
-      "sha": "bd34b7af9be321ae1cdfff13df134eab7dcf6b7a",
+      "sha": "f1a9ad1238511310c7c1988dd73c9b8104c34457",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/aria2c.tar?ref=main"
     },
     {
@@ -52,10 +52,10 @@
       "version": "0.0.0",
       "model": "@ax9000",
       "class": "service",
-      "size": "50472",
+      "size": "49756",
       "dep": "",
       "content": "应用docker引擎，可以实现虚拟化。",
-      "sha": "c759ba4382f8cd2205ac0a60495f956e96a745fd",
+      "sha": "d456dd89e08079bbf5ab618bd1c7353a17436c15",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/docker.tar?ref=main"
     },
     {
@@ -68,7 +68,7 @@
       "size": "27400",
       "dep": "",
       "content": "私人的文件管理（内建文件分享）",
-      "sha": "13e574bb7e05fc8a45d0dc55ea6c8e44a3e6a0eb",
+      "sha": "31a2479f59da673f74a82e06a54696238d7d5110",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/cloudreve.tar?ref=main"
     },
     {
@@ -81,7 +81,7 @@
       "size": "1340",
       "dep": "",
       "content": "实时性能监测工具。",
-      "sha": "b6b2334060e2313d014ada90b7464938f5735938",
+      "sha": "abd188d8f31f7c31dce04f29d6dde4d56a3439cf",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/netdata.tar?ref=main"
     },
     {
@@ -94,7 +94,7 @@
       "size": "16436",
       "dep": "",
       "content": "文件系统和云存储访问和同步文件。",
-      "sha": "2944679cacb8df353fa4c4aed3988f759bd346c8",
+      "sha": "5c25e65c96b6789eb92628f56e48b6cd7b35625f",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/rclone.tar?ref=main"
     },
     {
@@ -107,7 +107,7 @@
       "size": "1952",
       "dep": "",
       "content": "通过Web访问您的设备的terminal。",
-      "sha": "3cca5ed6b6ef2616ea35a01773386f5781e9eaf8",
+      "sha": "b1f3c56c5486f17c734d4f31611ae4ef149b5086",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/rtty.tar?ref=main"
     },
     {
@@ -120,7 +120,7 @@
       "size": "4780",
       "dep": "",
       "content": "通过Web访问您的设备的terminal。",
-      "sha": "a35ddef2e4413fc9eebb6417f2f69f834c912b20",
+      "sha": "107953e2e697a330cb6b70fab7eb94a987e03f53",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/rttys.tar?ref=main"
     },
     {
@@ -133,7 +133,7 @@
       "size": "36",
       "dep": "",
       "content": "FTP服务,主要用于传输文件。",
-      "sha": "3522cac4bbb6330d28e7036b08be57d9e71232ff",
+      "sha": "7132cfed55ca9191a7ac36e3efa5d047f370528a",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/vsftpd.tar?ref=main"
     },
     {
@@ -146,7 +146,7 @@
       "size": "124",
       "dep": "",
       "content": "超文本传输协议,适合用户间管理存储。",
-      "sha": "4985a3d4a56e2af24d1f4c8d335e98652a163cc9",
+      "sha": "ffb6b5c36469ab68e5e73b01f912d9d1522881d5",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/webdev.tar?ref=main"
     },
     {
@@ -172,7 +172,7 @@
       "size": "12",
       "dep": "",
       "content": "微信推送服务实时信息推送。",
-      "sha": "78229056caf6d042abb6139b60ed66bf1bbf0b3e",
+      "sha": "4f396f0be5cd12e76a9d3383ac7903e618c16a5b",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/wxserver.tar?ref=main"
     },
     {
@@ -195,10 +195,10 @@
       "version": "0.0.0",
       "model": "@7000,@ax9000",
       "class": "service",
-      "size": "27624",
+      "size": "27632",
       "dep": "",
       "content": "局域网组成一个虚拟局域网远程访问。",
-      "sha": "e05a43876abf432991dd7d22ec4231d7cf612785",
+      "sha": "9d5fb78efc0b1cad042e90f3a280b9ad2278b3bc",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/tailscale.tar?ref=main"
     },
     {
@@ -211,7 +211,7 @@
       "size": "4",
       "dep": "",
       "content": "虚拟内存，这需要ext4移动硬盘。",
-      "sha": "e0d3dddbde5be3900ea3ef52d0b464fb089daf78",
+      "sha": "8c114d08db2816bfe9112b0578274b165161f58c",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/swap.tar?ref=main"
     },
     {
@@ -224,7 +224,7 @@
       "size": "10984",
       "dep": "",
       "content": "文件管理器，管理设备的文件。",
-      "sha": "5f8bdee000b4f48a7ef8a003595d862951b6e8a8",
+      "sha": "e10660728cd5ae9fafad18c557b5497115ba42c5",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/filebrowser.tar?ref=main"
     },
     {
@@ -237,7 +237,7 @@
       "size": "8",
       "dep": "",
       "content": "smb设置工具。",
-      "sha": "37cfc5379131ed65fca467a3831efdb90ca83b8f",
+      "sha": "e84a8581aaf951c87c78867d3a87524719cc8c4e",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/samba_set.tar?ref=main"
     },
     {
@@ -250,7 +250,7 @@
       "size": "4",
       "dep": "",
       "content": "简单的示例程序。",
-      "sha": "5cbc19c4c865a19cfd3ed56497d8c5d52465d17a",
+      "sha": "fb14c6fdd712dada695a7edce216f4313b74cdf9",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/test.tar?ref=main"
     },
     {
@@ -263,7 +263,7 @@
       "size": "7560",
       "dep": "",
       "content": "强大而知名的全球宽带网络测速。",
-      "sha": "60cf26ab9f456d3feb2001418b27e0af4bbaeb3a",
+      "sha": "bcba160d0dda7594d1d9cb2e2387e06457d2af20",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/speedtest.tar?ref=main"
     },
     {
@@ -276,7 +276,7 @@
       "size": "4",
       "dep": "",
       "content": "磁盘测速工具。",
-      "sha": "4869128b8b88f2186dc263a48f06f7726e44698b",
+      "sha": "7ccf15ddecdee8ec1e8c94ce280dbd4c0d57d942",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/disktest.tar?ref=main"
     },
     {
@@ -289,7 +289,7 @@
       "size": "32",
       "dep": "",
       "content": "主动测试IP网络带宽的工具。",
-      "sha": "4f04cbb167259fd03ccb7061b10d952f823a6ff9",
+      "sha": "2ce3074a74f74b7bca1e8ed0a5c5290a71495685",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/iperf3server.tar?ref=main"
     },
     {
@@ -302,7 +302,7 @@
       "size": "36",
       "dep": "",
       "content": "主动测试IP网络带宽的工具。",
-      "sha": "c463ca7a5fe987793cd61c67f5c29ab1d07e634d",
+      "sha": "d237daea1ed48aa2a5bc929865791a3079f95472",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/iperf3client.tar?ref=main"
     },
     {
@@ -315,7 +315,7 @@
       "size": "4",
       "dep": "",
       "content": "UCI编辑器，方便修改uci信息。",
-      "sha": "d4e485f6821039e715c3069e345c94415dffb36c",
+      "sha": "255962ede7a6e08b89b4212bdb0bd438cdab2a25",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/uciedit.tar?ref=main"
     },
     {
@@ -341,7 +341,7 @@
       "size": "9056",
       "dep": "",
       "content": "支持 IPv6/IPv4 端口转发、动态域名等功能。",
-      "sha": "3cc438452104e1757671482a63bab568c9dafbc5",
+      "sha": "98856405f4ea4238f8a7c71f63df024929af0a0e",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/lucky.tar?ref=main"
     },
     {
@@ -351,10 +351,10 @@
       "version": "0.0.0",
       "model": "@7000,@ax9000",
       "class": "service",
-      "size": "9548",
+      "size": "9544",
       "dep": "",
       "content": "文件管理、端口映射、网络代理等功能。",
-      "sha": "e4db0495133f283bad48f889431609a4a2aed8c1",
+      "sha": "8ee7cbd5192a4fdf22cda82088f44f52aa754747",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/tfcenter.tar?ref=main"
     },
     {
@@ -367,7 +367,7 @@
       "size": "4780",
       "dep": "",
       "content": "OpenGPT4.5.8。",
-      "sha": "aa0317e5fb9415e202f389cd29fa46295644aff5",
+      "sha": "be1df3dce4901bed7813bf21979e79539b6830c3",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/ninja.tar?ref=main"
     },
     {
@@ -380,7 +380,7 @@
       "size": "3528",
       "dep": "",
       "content": "阿里云盘映射到本地，扫码登录",
-      "sha": "9e230c1cfb89f207a2e6656bf07eaccdd8e1fac4",
+      "sha": "03e08cf65525a7e3486d24c929e6f5bdc587056f",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/aliyundrive.tar?ref=main"
     },
     {
@@ -390,10 +390,10 @@
       "version": "0.0.0",
       "model": "@7000,@ax9000",
       "class": "service",
-      "size": "4736",
+      "size": "4732",
       "dep": "",
       "content": "公网访问本地网络。",
-      "sha": "98ea509798534ed9666e93df5b3704f630da238b",
+      "sha": "49ae6e159be9dd92e0d9221cb8c9751a551b00f6",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/cpolar.tar?ref=main"
     },
     {
@@ -406,7 +406,7 @@
       "size": "6968",
       "dep": "",
       "content": "brook代理本地和代理公网。",
-      "sha": "af440e9dc828d549fdcb11548f6528a91df3d873",
+      "sha": "f9728698484ba293849a1681ba13c1be35efd37a",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/brook.tar?ref=main"
     },
     {
@@ -419,7 +419,7 @@
       "size": "1260",
       "dep": "",
       "content": "UU加速器用来游戏加速。",
-      "sha": "c3dd90963161fc21a0572b7caf6a94de5508d9cb",
+      "sha": "7f8f57ed4d34b9199922ff69d9b9c5bf7e023bcb",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/uuplugin.tar?ref=main"
     },
     {
@@ -432,7 +432,7 @@
       "size": "608",
       "dep": "",
       "content": "terminal监控工具。",
-      "sha": "20489615c15bfc5553289fc8cb437474a184ab76",
+      "sha": "ad7f74f269eee5c53457da8322735621f868e789",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/btop.tar?ref=main"
     },
     {
@@ -442,10 +442,10 @@
       "version": "0.0.0",
       "model": "@7000,@ax9000",
       "class": "service",
-      "size": "6132",
+      "size": "6128",
       "dep": "",
       "content": "shell工具，执行shell使用。",
-      "sha": "b9b223c99d9d353f5bde4a9aee5a2576e7914cec",
+      "sha": "e2bcdcc2fcc811cc10cf7d8f1bc1222a50c35ab1",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/gotty.tar?ref=main"
     },
     {
@@ -458,7 +458,7 @@
       "size": "936",
       "dep": "",
       "content": "简单的http服务器",
-      "sha": "3c594555857e28e800367f2c811639e1eee5d3a7",
+      "sha": "70d6b22d01d1de50fff21a94217018d11ead2c6f",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/simple.tar?ref=main"
     },
     {
@@ -468,10 +468,10 @@
       "version": "0.0.0",
       "model": "@7000,@ax9000",
       "class": "service",
-      "size": "14636",
+      "size": "14632",
       "dep": "",
       "content": "导航页，自定义页面信息。",
-      "sha": "90570d0e99ab74fb54908cfe3429f742d91d54d8",
+      "sha": "64f38f0f4872252f2b8c4b4ddcaddb9a11be6fc5",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/sun_panel.tar?ref=main"
     },
     {
@@ -484,7 +484,7 @@
       "size": "7828",
       "dep": "",
       "content": "智能家居控制系统。",
-      "sha": "6b28fb291390057ca43b881c65acc81fd0b58caf",
+      "sha": "b174b775226768cf32f21fc6882cc23be9d03a6a",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/homebox.tar?ref=main"
     },
     {
@@ -497,7 +497,7 @@
       "size": "2784",
       "dep": "",
       "content": "一键内网穿透。",
-      "sha": "090caffa32d256c8bcd991d74b222eea7354328e",
+      "sha": "0c973941d9c929ca1fd52ae460922950adffc004",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/natpierce.tar?ref=main"
     },
     {
@@ -507,10 +507,10 @@
       "version": "0.0.0",
       "model": "@7000,@ax9000",
       "class": "other",
-      "size": "7012",
+      "size": "7016",
       "dep": "",
       "content": "frpc客户端用于内网穿透。",
-      "sha": "8894a785edd76c855d5b4f4ec2936a5a8afcbe3c",
+      "sha": "897372b1e803b7448aa70d97a3b961430318bc48",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/frpc-panel.tar?ref=main"
     },
     {
@@ -523,7 +523,7 @@
       "size": "7964",
       "dep": "",
       "content": "frpsservice端用于内网穿透。",
-      "sha": "3e78a43ef5e393765c040f32ca03c9ff515a0e5c",
+      "sha": "d18824062e83f423c2dfd481b9d9acec077f60f1",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/frps-panel.tar?ref=main"
     },
     {
@@ -536,7 +536,7 @@
       "size": "4448",
       "dep": "",
       "content": "npc客户端用于内网穿透。",
-      "sha": "d2126065e6ed3193a03860a51e428a93a56346f9",
+      "sha": "cf3c5bad6aeb6e21072c38edc5f065dede12d883",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/npc.tar?ref=main"
     },
     {
@@ -549,7 +549,7 @@
       "size": "6808",
       "dep": "",
       "content": "npsservice端用于内网穿透。",
-      "sha": "09d9210b4ff952da23add0a6bfc106daf2749c8d",
+      "sha": "8da4270387b0e99546138e9433e908b703d6d59b",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/nps.tar?ref=main"
     },
     {
@@ -559,10 +559,10 @@
       "version": "0.0.0",
       "model": "@7000,@ax9000",
       "class": "service",
-      "size": "32380",
+      "size": "32376",
       "dep": "",
       "content": "用于配置Nginx服务。",
-      "sha": "30da07a0ebf181ceab4ea2e300bf02fb4bc6d744",
+      "sha": "318b607de803bd4790fdac9877075307bd923dae",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/nginx_ui.tar?ref=main"
     },
     {
@@ -575,7 +575,7 @@
       "size": "15720",
       "dep": "",
       "content": "创建属于自己的音乐网站。",
-      "sha": "37c4ade92637a85adadee9bdefcfb961e677da0d",
+      "sha": "1f0be85506aa5242c01571ed79ac0fbc97e1e9ef",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/navidrome.tar?ref=main"
     },
     {
@@ -588,7 +588,7 @@
       "size": "17760",
       "dep": "",
       "content": "创建属于自己的视频网站。",
-      "sha": "48f55b1a0cddb10cf2d7d8ee216464910a5aa8cf",
+      "sha": "07fa59194591d6895c8a1e7d94fddae6b804a22c",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/stash.tar?ref=main"
     },
     {
@@ -598,10 +598,10 @@
       "version": "0.0.0",
       "model": "@7000,@ax9000",
       "class": "terminal",
-      "size": "3084",
+      "size": "3088",
       "dep": "",
       "content": "一个docker-UI。",
-      "sha": "00f5e68ac240a6d02b9f4f6c67f58da3c1da2269",
+      "sha": "7d35a8dab80fa415b5f8c3a8e3e24087c94762c5",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/docker_ext.tar?ref=main"
     },
     {
@@ -614,7 +614,7 @@
       "size": "2384",
       "dep": "",
       "content": "内网穿透功能，在terminal使用。",
-      "sha": "c1df0e80eeadfd98ac039e01a735ea2be80985a7",
+      "sha": "c9224eeab260dc7995be2264528835d277f1cabf",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/natapp.tar?ref=main"
     },
     {
@@ -627,7 +627,7 @@
       "size": "3916",
       "dep": "",
       "content": "路由器异地组网功能，在terminal使用。",
-      "sha": "50501240c348d2bedc9045f3cae2eaec5efb1a4d",
+      "sha": "6b1c3d50a07818668ff224f27a7a894ecf8d20c5",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/goodlink.tar?ref=main"
     },
     {
@@ -640,7 +640,7 @@
       "size": "372",
       "dep": "",
       "content": "免费的网络加速，在terminal使用。",
-      "sha": "32c321cc5bc250569dfb08d2f9e696ed61a1c063",
+      "sha": "d323537ce56167938ab0112f34c83f0aa11c8f08",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/speederv2.tar?ref=main"
     },
     {
@@ -653,7 +653,7 @@
       "size": "9036",
       "dep": "",
       "content": "雷神(leigod.com)加速器，ax9000可用",
-      "sha": "21ae53d713e4e87a4c446a156f42abcf72a5c6ee",
+      "sha": "1c4b6f0f9ede7d3ebb7131b55cc46e0cdbc0c7fa",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/leigod.tar?ref=main"
     },
     {
@@ -875,7 +875,7 @@
       "size": "24896",
       "dep": "",
       "content": "来自群友小米BE7000分享的异地组网功能。",
-      "sha": "480c10e4e50781ce157dce9a1ad9d8cdfc9b1fc4",
+      "sha": "3d7eecef56ea1b01d0e88035d6da3c227ccedf72",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/easytier.tar?ref=main"
     },
     {
@@ -1308,7 +1308,7 @@
       "size": "5676",
       "dep": "",
       "content": "VNC是一款很实用的可以实现远程桌面控制的小工具",
-      "sha": "1bd1e6c2058d5f8f6e5045ed93454a695e9f8385",
+      "sha": "68f706b1e724d07776a7bf4445b20a3ba6e8b5b3",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/vnc.tar?ref=main"
     },
     {
@@ -1321,7 +1321,7 @@
       "size": "1272",
       "dep": "",
       "content": "来自群友",
-      "sha": "e2134ad92d6e938f05ed733cfdc6b319c1aba9e7",
+      "sha": "b75504a460b8b540b0f768bca05ac13ac00ad020",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/vnt.tar?ref=main"
     },
     {
@@ -1347,7 +1347,7 @@
       "size": "1104",
       "dep": "",
       "content": "压缩解压工具，在terminal使用。",
-      "sha": "2069ce38757e58d8dd7e268e313850b423b7dea6",
+      "sha": "878c1b685983f4a1ef5b4916a06013371f81fbd1",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/7z.tar?ref=main"
     },
     {
@@ -1360,7 +1360,7 @@
       "size": "128",
       "dep": "",
       "content": "磁盘管理工具，可以管理磁盘分区。",
-      "sha": "a019ef5054baeee6133e1bb33a7e4e3974826715",
+      "sha": "7f077eaeb6094887ae476bf20419f7b93d7e45d5",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/cfdisk.tar?ref=main"
     },
     {
@@ -1370,10 +1370,10 @@
       "version": "0.0.0",
       "model": "@7000,@ax9000",
       "class": "service",
-      "size": "2956",
+      "size": "2952",
       "dep": "",
       "content": "动态解析DDNS域名。",
-      "sha": "7fb47d3cb24138752e4d122126bc49fec48b2904",
+      "sha": "c8f1f15e015b7ff99bc734ea2e1343e0e32c78d1",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/ddns_go.tar?ref=main"
     },
     {
@@ -1386,7 +1386,7 @@
       "size": "624",
       "dep": "",
       "content": "仅测试ax9000和be10000。",
-      "sha": "17950141ed820374e697ea1494dc085083d58269",
+      "sha": "a46413ea80f6fee1c4a612d4471ef995918ee7a5",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/fancontrol.tar?ref=main"
     },
     {
@@ -1399,7 +1399,7 @@
       "size": "44",
       "dep": "",
       "content": "终端系统管理和监控工具。",
-      "sha": "1680aff96960fbaa1d354e0c36d554de9d3c67d9",
+      "sha": "eee3ac69d107041be2972109502742dda75e05bf",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/htop.tar?ref=main"
     },
     {
@@ -1412,7 +1412,7 @@
       "size": "52",
       "dep": "",
       "content": "终端监控流量走向工具。",
-      "sha": "6306741eb7f56bcb9d9968d5e9ea634242cce3ad",
+      "sha": "c4c7e75803f60398ea896e79090f4f3162306bfc",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/iptraf.tar?ref=main"
     },
     {
@@ -1425,7 +1425,7 @@
       "size": "9184",
       "dep": "",
       "content": "终端git管理工具。",
-      "sha": "55ba4fcaf23b15d0242e9bd9dcc6b29dd500a0ec",
+      "sha": "1c1c4e59aba681f8c47d3153934faee976abd8e4",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/lazygit.tar?ref=main"
     },
     {
@@ -1438,7 +1438,7 @@
       "size": "2864",
       "dep": "",
       "content": "网络测速工具，一键测速。",
-      "sha": "b7390c6543f1f881b13a5bb2cd2aefa284717683",
+      "sha": "bb36bc343a76dbce92411284f3ce8d00ac9fd30b",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/librespeed-cli.tar?ref=main"
     },
     {
@@ -1451,7 +1451,7 @@
       "size": "1560",
       "dep": "",
       "content": "网络优化效果显著。",
-      "sha": "76f01976f998ef85196faac0547a347f77ca6de2",
+      "sha": "889a8f96f20295f2252a901374c442095f085a39",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/lingmaxdns.tar?ref=main"
     },
     {
@@ -1464,7 +1464,7 @@
       "size": "2528",
       "dep": "",
       "content": "http，https网络管理。",
-      "sha": "56be9f0eb480c4f043f31ef28ea54cc715c75490",
+      "sha": "7da3916ea376079ddb03c1d379583e247a2fd179",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/mitmproxy.tar?ref=main"
     },
     {
@@ -1477,7 +1477,7 @@
       "size": "2048",
       "dep": "",
       "content": "iptv在线转播，相当于加强版的udpxy。",
-      "sha": "6babb5c82813a1885087d4d128ef8b105b9a7f6b",
+      "sha": "4072cba8974e3f773882a962c4412eccd56fb466",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/myiptv.tar?ref=main"
     },
     {
@@ -1490,7 +1490,7 @@
       "size": "26732",
       "dep": "",
       "content": "部分插件依赖的node",
-      "sha": "cad0ff9880821117f32e0448c2a6c1961e79c11e",
+      "sha": "7d863b27c3dc3e49f52f06e4358a56075686fa2b",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/node.tar?ref=main"
     },
     {
@@ -1503,7 +1503,7 @@
       "size": "96",
       "dep": "",
       "content": "花生壳，内网穿透客户端。",
-      "sha": "b4060b85c5833155ced59e83d4ad8a312a70c3e4",
+      "sha": "f24aa45f3e47167eb85c58b37d2cdbe3778cc4d4",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/phtunnel.tar?ref=main"
     },
     {
@@ -1516,7 +1516,7 @@
       "size": "14632",
       "dep": "",
       "content": "下载种子非常好用。",
-      "sha": "ce84a12adfd2f7f93accf85db4f3b6cf017be93c",
+      "sha": "524ebcea976a14b52d9b2d18c9755b85d2c166be",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/qbittorrent.tar?ref=main"
     },
     {
@@ -1529,7 +1529,7 @@
       "size": "1576",
       "dep": "",
       "content": "DNS优化功能，在terminal使用。",
-      "sha": "2085249864fe47fc1bb4e9ca4ad289fb43ea691d",
+      "sha": "21029910eec5a51e29c7f306a120c73e0afccbd2",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/smartdns.tar?ref=main"
     },
     {
@@ -1542,7 +1542,7 @@
       "size": "2136",
       "dep": "",
       "content": "全球宽带网络测速。",
-      "sha": "2a6b90f0dc78df2f9002ed4ddc97e72a831a6eed",
+      "sha": "7f0b595635251bfeb35c4a913dc108bd807584c7",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/speedtest-go.tar?ref=main"
     },
     {
@@ -1555,7 +1555,7 @@
       "size": "6764",
       "dep": "",
       "content": "网络唤醒功能。",
-      "sha": "80b4bdabcde60d5e2b5521b2e5aa06a05f26b904",
+      "sha": "eb7699f15ba8cb23b8127b70a017402d6484e04c",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/upsnap.tar?ref=main"
     },
     {
@@ -1568,7 +1568,7 @@
       "size": "2444",
       "dep": "",
       "content": "IPsec/L2TP/EtherIP/L2TPv3/openvpn的服务端。",
-      "sha": "d797f08a9529a37f9595f56e48dd7776da0d8161",
+      "sha": "fafc9a687a7f8c57938815ae46209a63f9505cf0",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/vpnserver.tar?ref=main"
     },
     {
@@ -1581,7 +1581,7 @@
       "size": "2656",
       "dep": "",
       "content": "网络唤醒功能，若需唤醒请先在插件页添加设备。",
-      "sha": "3ebc775307865b7cb00669bd5b68b8e173188881",
+      "sha": "e56ea81dacf576becdd5ca471a2dcd2703899480",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/wol.tar?ref=main"
     },
     {
@@ -1594,7 +1594,7 @@
       "size": "8372",
       "dep": "",
       "content": "一个付费的穿透工具。",
-      "sha": "b043c2b5b3e0c94c654fb7f441f616fdd20a24b9",
+      "sha": "cad71356d5fc731b9ca04cd858a8c3540ca75696",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/zeronews.tar?ref=main"
     },
     {
@@ -1607,7 +1607,7 @@
       "size": "4552",
       "dep": "",
       "content": "网络端口和存活IP扫描，方便发现本地设备。",
-      "sha": "8c9ea5ac8dca5757fa536796db5d1b03a69483ee",
+      "sha": "a36a4af85c1008c0710fdd562bf9e77689699e9d",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/template.tar?ref=main"
     },
     {
@@ -1620,7 +1620,7 @@
       "size": "6088",
       "dep": "",
       "content": "文件分享，上传，下载，图床，视频。",
-      "sha": "e81c571ac2ce19415ffd39cb1c97c52044008d4e",
+      "sha": "9b3170ef021e0d68f9f1d3e5641442f21e1b400c",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/gofile.tar?ref=main"
     },
     {
@@ -1633,7 +1633,7 @@
       "size": "32",
       "dep": "",
       "content": "迅雷的快鸟提速功能，部分地区支持宽带提速。",
-      "sha": "5c6879b23f932154959d00018257ae8cde44672d",
+      "sha": "2968ec40fdae2c8399ca6bdb4a006c4e9a709f92",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/broadband.tar?ref=main"
     },
     {
@@ -1643,10 +1643,10 @@
       "version": "0.0.0",
       "model": "@7000,@ax9000",
       "class": "service",
-      "size": "15960",
+      "size": "15956",
       "dep": "",
       "content": "种子磁力下载工具。",
-      "sha": "33fbe1f61845fd05559b9d01f73da11f94efc43b",
+      "sha": "41f8004b322e6ad7f7d7971625ef251df2901e62",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/qbittorrent_nox.tar?ref=main"
     },
     {
@@ -1656,10 +1656,10 @@
       "version": "0.0.0",
       "model": "@7000,@ax9000",
       "class": "service",
-      "size": "3296",
+      "size": "16580",
       "dep": "",
       "content": "支持内网穿透，DDNS，服务器监控",
-      "sha": "f9098f1d7fb90b07cf4a6eee6ec111091dfa5e58",
+      "sha": "5c3f2bb67f89ed388f40c48046da28473550175f",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/dashboard.tar?ref=main"
     },
     {
@@ -1669,10 +1669,10 @@
       "version": "0.0.0",
       "model": "@7000,@ax9000",
       "class": "service",
-      "size": "18860",
+      "size": "18824",
       "dep": "",
       "content": "支持云盘绑定，支持多种存储的文件列表程序",
-      "sha": "96ba0970a4ef2a80cc11e6e8d301a25ddc6cfe53",
+      "sha": "5eac9a04cc1c29ea01a8c7f412bb288295b54ac3",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/go-drive.tar?ref=main"
     },
     {
@@ -1685,7 +1685,7 @@
       "size": "30968",
       "dep": "",
       "content": "由开源版alist改编的新版本，功能与alist完全一样",
-      "sha": "d2dc2caf40fb16e80ac466a00c6d512f0ae1f2f4",
+      "sha": "64678c01307b09da15d999b3d004c704b0d45245",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/openlist.tar?ref=main"
     },
     {
@@ -1695,10 +1695,10 @@
       "version": "0.0.0",
       "model": "@7000,@ax9000",
       "class": "service",
-      "size": "22572",
+      "size": "22576",
       "dep": "",
       "content": "由filebrowser改编的新版本，界面进行了优化",
-      "sha": "60840a507dd398bcee617d2d9f212d7c04ca31a4",
+      "sha": "4a6cddb747d063bc00483d2d98f7683acf7c0ae9",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/filebrowser2.tar?ref=main"
     },
     {
@@ -1711,7 +1711,7 @@
       "size": "2124",
       "dep": "",
       "content": "安全、快速、简单的点对点传输桌面，文件，文本，无需注册，即传即用",
-      "sha": "01c01dcd4f6e6cccaff24b3157e73594044a06a8",
+      "sha": "5d6ac82a223cdd50f32f524ff52eda71733f3d17",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/file_transfer.tar?ref=main"
     },
     {
@@ -1724,7 +1724,7 @@
       "size": "932",
       "dep": "",
       "content": "一个简单且实用的测速服务",
-      "sha": "5779a60a9978fab73b7893c242de496652d80b13",
+      "sha": "a371a3c58d3f7bb194959d8c9028376c1ed755ff",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/netpanel.tar?ref=main"
     },
     {
@@ -1737,7 +1737,7 @@
       "size": "1708",
       "dep": "",
       "content": "一个非常简单且使用的文件管理服务",
-      "sha": "2c0d787266d98eecf230642079a614fc8e7e4773",
+      "sha": "7ba8ad48fbcf93908292673cfe24392dd8c87845",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/dufs.tar?ref=main"
     },
     {
@@ -1750,7 +1750,7 @@
       "size": "3128",
       "dep": "",
       "content": "一个非常简单的Docker状态查看和管理工具",
-      "sha": "139b2ad60c6f7bcbadc07c840600eb9814d2db44",
+      "sha": "161a86eecbab3268457422fe65a4ee782df6fd27",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/ctop.tar?ref=main"
     },
     {
@@ -1763,7 +1763,7 @@
       "size": "484",
       "dep": "",
       "content": "一个监测接口状态的工具,可接口实时网络速度",
-      "sha": "e4f12b42e9bc150bbceeb6f7901971d4ecb628ee",
+      "sha": "fcc2346627b5100972747704cc4dfe1835d3dbd3",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/bmon.tar?ref=main"
     },
     {
@@ -1776,7 +1776,7 @@
       "size": "9496",
       "dep": "",
       "content": "提供socks5丶ss丶vless...等服务端，仅供国内点对点加密数据传输使用",
-      "sha": "83bd02974956f7514a48c19649bfb73ec67c2c47",
+      "sha": "3fb465db8913e06b5d0df7c5236424da8e47bc5e",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/xray.tar?ref=main"
     },
     {
@@ -1789,7 +1789,7 @@
       "size": "4400",
       "dep": "",
       "content": "非常美观的操作界面，可以操作主控端·服务端·客户端",
-      "sha": "b14b258e020c64aa00b726ded385e337849156df",
+      "sha": "075a5aab885f04cd0f94fd5883e595c93cf21731",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/nodepassdash.tar?ref=main"
     },
     {
@@ -1799,10 +1799,10 @@
       "version": "0.0.0",
       "model": "@7000,@ax9000",
       "class": "service",
-      "size": "2484",
+      "size": "2480",
       "dep": "",
       "content": "这是核心，默认启动主控,可实现中转链路/内网穿透/单端转发/隧道转发,更多功能在命令行实现",
-      "sha": "99bf85dc37ad90fda0d03a014f1fd7c58d8cecdd",
+      "sha": "d881f99613f23ae3d9795301d989cc8076373392",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/nodepass.tar?ref=main"
     },
     {
@@ -1815,7 +1815,7 @@
       "size": "6716",
       "dep": "",
       "content": "订阅管理软件",
-      "sha": "30233d17832707946abe5d23ccd41754be4fc62c",
+      "sha": "b1ae2f6ba270ceccafacea3e73f07c30f96f0fde",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_tar/sublinkX.tar?ref=main"
     },
     {
@@ -1828,7 +1828,7 @@
       "size": "3984",
       "dep": "",
       "content": "终端文件管理工具",
-      "sha": "fbca86f56c20d36f8e192e6d910235d0821ef8f1",
+      "sha": "e77a8575ed07fac34833706bf2034419ea30efdf",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_tar/yazi.tar?ref=main"
     },
     {
@@ -1838,10 +1838,10 @@
       "version": "0.0.0",
       "model": "@7000,@ax9000",
       "class": "service",
-      "size": "8948",
+      "size": "8956",
       "dep": "",
       "content": "Iptv管理工具",
-      "sha": "e79ce9462222d4f1dbbceaaae22938e366f0e051",
+      "sha": "ab15c840b0e62a4406b3a0f72f668539eeb4c69f",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_tar/iptv_server.tar?ref=main"
     },
     {
@@ -1851,10 +1851,10 @@
       "version": "0.0.0",
       "model": "@7000,@ax9000",
       "class": "service",
-      "size": "4804",
+      "size": "4800",
       "dep": "",
       "content": "vps管理工具",
-      "sha": "ce1c467c244ee65ffdbd35bd85e558cce1a3e344",
+      "sha": "0d609f6f5045234540a5b36084870fa520b9f24d",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_tar/vps_panel.tar?ref=main"
     },
     {
@@ -1867,7 +1867,7 @@
       "size": "6792",
       "dep": "",
       "content": "测试本地设备和路由器之间的网络速度",
-      "sha": "de68beaa0712fdffbcd040fc6e45868295092c0b",
+      "sha": "78c87a738844bfc1fb193ff1edd0b7d3cb08b554",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_tar/speed_backend.tar?ref=main"
     },
     {
@@ -1880,7 +1880,7 @@
       "size": "588",
       "dep": "",
       "content": "IPTV 流媒体转发服务器",
-      "sha": "ed11c9f99501e634331ff338e9248b85d8dbdd5f",
+      "sha": "74835b201cb315a00c16b7d285cf0beca926cf9e",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_tar/rtp2httpd.tar?ref=main"
     },
     {
@@ -1890,10 +1890,10 @@
       "version": "0.0.0",
       "model": "@7000,@ax9000",
       "class": "service",
-      "size": "68792",
+      "size": "69476",
       "dep": "",
       "content": "FlatNas 是一个轻量级、高度可定制的个人导航页与仪表盘系统",
-      "sha": "9451ad0e1e51e9aa31e1d4dd5eb75a22adcdca66",
+      "sha": "0a440bfde95cfc9c60186ca4b94a6cc83169e1a1",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_tar/flatnas.tar?ref=main"
     },
     {
@@ -1903,10 +1903,10 @@
       "version": "0.0.0",
       "model": "@7000,@ax9000",
       "class": "service",
-      "size": "3116",
+      "size": "3120",
       "dep": "",
       "content": "win-sshpass 是一个专为 AI 自动化设计的客户端",
-      "sha": "d52d686e6b81c1f85b2f1b65b3a69164b5f29881",
+      "sha": "a5af0910860b97289aa4429878ca87328385bc74",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_tar/win_sshpass.tar?ref=main"
     },
     {
@@ -1916,10 +1916,10 @@
       "version": "0.0.0",
       "model": "@7000,@ax9000",
       "class": "service",
-      "size": "5360",
+      "size": "5364",
       "dep": "",
       "content": "一站式管理网络、域名、证书与服务，让一切安全、稳定、简单",
-      "sha": "edbc85f356b5f58bcbcde3a24b9d209028da3272",
+      "sha": "486c61e09d83ad27a1aae84cf1bbc6c043d83899",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_tar/linkstar.tar?ref=main"
     },
     {
@@ -1929,10 +1929,10 @@
       "version": "0.0.0",
       "model": "@7000,@ax9000",
       "class": "other",
-      "size": "5340",
+      "size": "5344",
       "dep": "",
       "content": "这是网关，用于将消息推送到安卓或苹果设备。",
-      "sha": "e3446bd3bc08e5d1a7e7ccf9b0a2d7cf4bf8613d",
+      "sha": "0443492626ab5bbfebfca0fd995620eff6756912",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/pushgo_gateway.tar?ref=main"
     },
     {
@@ -1945,7 +1945,7 @@
       "size": "1796",
       "dep": "",
       "content": "这是一条命令、机器可读的 JSON 或交互式图形用户界面。",
-      "sha": "3efa912a029b2a7a5bf4a4e79f1bfe66d4506d84",
+      "sha": "8b413f294ce4337f20649928257476f3e2b0e6fd",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/witr.tar?ref=main"
     },
     {
@@ -1955,10 +1955,10 @@
       "version": "0.0.0",
       "model": "@7000,@ax9000",
       "class": "service",
-      "size": "4280",
+      "size": "4276",
       "dep": "",
       "content": "Web版ssh客户端 + (sshd,sftp)服务端实现。",
-      "sha": "381784383858f550e8d70a50a528ca036c22c793",
+      "sha": "f515e4eef6575f8e4adb0e5b5d28ff240165e059",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/GoWebSSH.tar?ref=main"
     },
     {
@@ -1968,10 +1968,10 @@
       "version": "0.0.0",
       "model": "@7000,@ax9000",
       "class": "service",
-      "size": "3868",
+      "size": "3872",
       "dep": "",
       "content": "Hetty 是一款用于安全研究的 HTTP 工具包",
-      "sha": "64166f00c14422e12ebda527828386913afdf16a",
+      "sha": "4029cd13baa4fcc01f47d098b7a09713640d7d8f",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/hetty.tar?ref=main"
     },
     {
@@ -1984,7 +1984,7 @@
       "size": "656",
       "dep": "",
       "content": "rsync是终端界面—可管理可复用的配置文件",
-      "sha": "47c165f29d8c15c3f812380737626e6b28e2f67d",
+      "sha": "f12d9ff7da3c4b5d8616bd6f9ca4302a6c2efb74",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/lazyrsync.tar?ref=main"
     },
     {
@@ -1997,7 +1997,7 @@
       "size": "19044",
       "dep": "",
       "content": "Gatus 是一款面向开发者的健康仪表盘，可让您通过 HTTP、ICMP、TCP 甚至 DNS 查询来监控您的服务",
-      "sha": "45f2d021f989975348725a6f53c48ebfe93bcc42",
+      "sha": "6b6e8667a53fd0013e36f74f24b31d7316bc9c59",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/gatus.tar?ref=main"
     },
     {
@@ -2010,7 +2010,7 @@
       "size": "4156",
       "dep": "",
       "content": "LocalSend是可让您通过本地网络安全地与附近设备共享文件和消息，无需互联网连接。",
-      "sha": "34bd5ec09f1a69a4d3306d5ac56781c2d7a728f4",
+      "sha": "2e28b8703654114220776801db3c28b551fb769a",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/localsend.tar?ref=main"
     }
   ]
