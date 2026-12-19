@@ -1,7 +1,7 @@
 {
   "title": "小米路由器 - 软件中心",
   "content": "0",
-  "rom_version": "9.7.7",
+  "rom_version": "9.8.3",
   "rom_version_info": "新版本：$version<br>更新内容<br>全新界面<br>增加扩展功能<br>更新所有插件<br>修复BUG...",
   "down_xxx_url": "https://api.github.com/repos/V2023H/xxx_box/contents/new_xxx/xxx_install?ref=main",
   "box": [
@@ -872,10 +872,10 @@
       "version": "0.0.0",
       "model": "@7000,@ax9000",
       "class": "service",
-      "size": "24896",
+      "size": "3712",
       "dep": "",
       "content": "来自群友小米BE7000分享的异地组网功能。",
-      "sha": "3d7eecef56ea1b01d0e88035d6da3c227ccedf72",
+      "sha": "6cbb84a16aafebae97ab85f5d052b3ce7b05390d",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/easytier.tar?ref=main"
     },
     {
@@ -2012,6 +2012,45 @@
       "content": "LocalSend是可让您通过本地网络安全地与附近设备共享文件和消息，无需互联网连接。",
       "sha": "2e28b8703654114220776801db3c28b551fb769a",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/localsend.tar?ref=main"
+    },
+    {
+      "ID": 10053,
+      "name": "easytier-core",
+      "title": "核心命令",
+      "version": "0.0.0",
+      "model": "@7000,@ax9000",
+      "class": "service",
+      "size": "16944",
+      "dep": "",
+      "content": "异地组网功能",
+      "sha": "904e47688cab9a495fcd21d99e275b871a6b48fb",
+      "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/easytier-core.tar?ref=main"
+    },
+    {
+      "ID": 10054,
+      "name": "local-ai",
+      "title": "AI引擎",
+      "version": "0.0.0",
+      "model": "@7000,@ax9000",
+      "class": "service",
+      "size": "41132",
+      "dep": "",
+      "content": "LocalAI 是一款开源 AI 引擎。",
+      "sha": "e14f8028fe3f7c0cdd259309d95ad782a1371ed4",
+      "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/local-ai.tar?ref=main"
+    },
+    {
+      "ID": 10055,
+      "name": "easytier-web-embed",
+      "title": "WEB客户端",
+      "version": "0.0.0",
+      "model": "@7000,@ax9000",
+      "class": "service",
+      "size": "24912",
+      "dep": "",
+      "content": "异地组网功能",
+      "sha": "9aaf3f53a866ef87eaf639deff3559b2d17c24a6",
+      "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/easytier-web-embed.tar?ref=main"
     }
   ]
 }
