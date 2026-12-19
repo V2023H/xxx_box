@@ -1,7 +1,7 @@
 {
   "title": "小米路由器 - 软件中心",
   "content": "0",
-  "rom_version": "9.8.3",
+  "rom_version": "9.8.4",
   "rom_version_info": "新版本：$version<br>更新内容<br>全新界面<br>增加扩展功能<br>更新所有插件<br>修复BUG...",
   "down_xxx_url": "https://api.github.com/repos/V2023H/xxx_box/contents/new_xxx/xxx_install?ref=main",
   "box": [
@@ -2051,6 +2051,19 @@
       "content": "异地组网功能",
       "sha": "9aaf3f53a866ef87eaf639deff3559b2d17c24a6",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/easytier-web-embed.tar?ref=main"
+    },
+    {
+      "ID": 10056,
+      "name": "91video",
+      "title": "短视频",
+      "version": "0.0.0",
+      "model": "@7000,@ax9000",
+      "class": "service",
+      "size": "13244",
+      "dep": "",
+      "content": "在线播放视频的网页端",
+      "sha": "9447ae793668d840662090c70b1c9ca48f45cdcb",
+      "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/91video.tar?ref=main"
     }
   ]
 }
