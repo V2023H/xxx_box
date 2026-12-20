@@ -221,10 +221,10 @@
       "version": "0.0.0",
       "model": "@7000,@ax9000",
       "class": "service",
-      "size": "10984",
+      "size": "10988",
       "dep": "",
       "content": "文件管理器，管理设备的文件。",
-      "sha": "e10660728cd5ae9fafad18c557b5497115ba42c5",
+      "sha": "ada1f1797823b1e85f01c92e39e9db838d54a78a",
       "download": "https://api.github.com/repos/V2023H/xxx_box/contents/new_box/filebrowser.tar?ref=main"
     },
     {
